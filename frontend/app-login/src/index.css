@@ -35,6 +35,13 @@ h1 {
   line-height: 1.1;
 }
 
+input{
+  border-radius: 6px;
+  background-color: white;
+  color: black;
+  height: 24px;
+}
+
 button {
   border-radius: 8px;
   border: 1px solid transparent;
